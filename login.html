@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Login/Register</title>
+  <link rel="stylesheet" href="button.css" />
+</head>
+<body>
+  <div class="container">
+  
+    <div class="form-box active" id="login-form">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="form-group">
+         
+          <input type="text" id="login-username" name="username" placeholder="Enter your username" required/>
+        </div>
+        <div class="form-group">
+        
+          <input type="password" id="login-password" name="password" placeholder="Enter your password" required/>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+      <p class="center-text">
+        Don't have an account? 
+        <a href="#" onclick="showForm('register-form')">Register here</a>
+      </p>
+    </div>
+
+ 
+    <div class="form-box" id="register-form">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <div class="form-group">
+          
+          <input type="text" id="register-username" name="username" placeholder="Enter your username" required/>
+        </div>
+        <div class="form-group">
+       
+          <input type="email" id="register-email" name="email" placeholder="Enter your email" required/>
+        </div>
+        <div class="form-group">
+          
+          <input type="password" id="register-password" name="password" placeholder="Enter your password" required/>
+        </div>
+        <button type="submit">Register</button>
+      </form>
+    <p class="center-text">
+        Already have an account? 
+  <a href="#" onclick="showForm('login-form')">Login</a>
+</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

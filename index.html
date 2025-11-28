@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+
+  <STYle> 
+   html {
+      scroll-behavior; smooth;
+    }
+    </STYle>
+
+  
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Stefani.</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+           <li><b id="logoutBtn" class="logout">Logout</b></li> 
+        </ul>
+      </div>
+    </nav>
+    
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="clientmain.png" alt="John Doe profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Ariane Stefani Zerna</h1>
+        <p class="section__text__p2">Aspiring Fullstack Developer</p>
+        <div class="btn-container">
+          <a href="./assets/client.pdf" download>
+  <button class="btn btn-color-2">
+    Download CV
+  </button>
+</a>
+
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+      
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="clientbmw.png"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Skills</h3>
+              <ul>
+                <li>Frontend Development</li>
+                <li>Backend Develpoment</li>
+                 <li>Basic Python and Java</li>
+              </ul>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Hobbies</h3>
+               <ul>
+                <li>Coding Small Problems</li>
+                <li>Dancing</li>
+                <li>Going To The Gym</li>
+                <li>Sleeping</li>
+             </ul>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              Hi! I'm a first-year BSIT student with a passion for technology and problem-solving. 
+              As an aspiring full-stack developer, I'm eager to master both front-end and back-end development, building innovative 
+              web applications that create meaningful user experiences and solve real-world challenges.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+    
+    <section id="projects">
+      
+      
+      <p class="section__text__p1">Browse My Recent <br> <h1 style="margin-left: 535px;">Projects</h1></p>
+      
+   <h1 class="title" style="color: white;">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project1.png"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Personal Portfolio</h2>
+            <p>A responsive personal portfolio website showcasing my skills, projects, and journey as an aspiring 
+              full-stack developer using modern web technologies.</p>
+            <div class="btn-container">
+              
+              
+             
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project2.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">WhoWantsToBeABillionaire</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn">
+                In Progress...
+              </button>
+            </div>
+          </div>
+       
+           
+             
+          
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:zarianestefani@gmail.com">zarianestefani@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/fb.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon" />
+          <p><a href="https://www.facebook.com/share/182DW5EdXR/">Facebook</p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <p>Copyright &#169; 2025 Stefani Zerna. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
